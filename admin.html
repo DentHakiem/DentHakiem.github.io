@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>إدارة الأرشيف</title><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<style>
+body{margin:0;background:#0d1b24;color:#e8f0f3;font-family:Tahoma,Arial,sans-serif;line-height:1.6}main{max-width:760px;margin:0 auto;padding:16px}
+.card{background:linear-gradient(145deg,#12324a,#0f2837);border:1px solid #1f4a63;border-radius:16px;padding:16px;margin-bottom:14px}
+h1{color:#d9b25f;font-size:22px}h2{color:#4fd0d6;font-size:17px;margin:0 0 10px}label{display:block;font-size:13px;color:#9db1ba;margin-top:8px}
+input,select,textarea,button{font:inherit;width:100%;box-sizing:border-box;padding:9px;border-radius:9px;border:1px solid #23485c;background:#0d1b24;color:#e8f0f3}
+button{cursor:pointer;width:auto;padding:9px 18px}button.p{background:#4fd0d6;color:#06222c;font-weight:700;border:0}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid #23485c}.m{color:#9db1ba;font-size:13px}#st{white-space:pre-wrap}
+</style></head><body><main>
+<h1>🦷 إدارة أرشيف الحالات</h1>
+<div class="card"><h2>1) ربط GitHub (مرة واحدة)</h2>
+<label>اسم المستخدم على GitHub<input id="u" dir="ltr"></label><label>اسم المستودع (Repository)<input id="r" dir="ltr"></label>
+<label>الفرع<input id="b" dir="ltr" value="main"></label><label>التوكن (Token)<input id="t" type="password" dir="ltr"></label>
+<p class="m">التوكن بيتحفظ على موبايلك بس. اعمله بصلاحية Contents: Read and write لمستودع واحد فقط.</p><button id="sv">حفظ</button></div>
+<div class="card"><h2>2) إضافة حالة</h2>
+<label>القسم<select id="cat"></select></label><label>العنوان (اختياري، تلقائي Case N)<input id="ti"></label><label>الوصف (بدون اسم المريض)<input id="de"></label>
+<label>صور / فيديو (الفيديو حتى 25 ميجا)<input id="fs" type="file" accept="image/*,video/*" multiple></label>
+<p class="m">تأكد من موافقة المريض، وإن الصور مفيهاش اسمه.</p><button class="p" id="go">نشر الحالة</button><div id="st" class="m"></div></div>
+<div class="card"><h2>3) الحالات الحالية</h2><div id="ls" class="m">...</div></div>
+</main><script>
+const $=s=>document.querySelector(s);
+const CATS=[{k:'rest',n:'حشو',ch:[{k:'rct',n:'حشو عصب',ch:[{k:'ant',n:'حشو عصب الأسنان الأمامية'},{k:'post',n:'حشو عصب الضروس الخلفية'}]},{k:'op',n:'حشو عادي'},{k:'est',n:'حشو تجميلي'}]},{k:'pro',n:'تركيبات',ch:[{k:'zir',n:'تركيبات زيركونيا وإيماكس'},{k:'pfm',n:'تركيبات بورسلين'}]},{k:'scal',n:'جير وصبغات'},{k:'impl',n:'زراعة'},{k:'ortho',n:'تقويم'}];
+const leaves=(a,p=[],l=[])=>a.flatMap(n=>n.ch?leaves(n.ch,[...p,n.k],[...l,n.n]):[[[...p,n.k].join('/'),[...l,n.n].join(' › ')]]);
+$('#cat').innerHTML=leaves(CATS).map(([v,l])=>`<option value="${v}">${l}</option>`).join('');
+let cfg={};try{cfg=JSON.parse(localStorage.getItem('dh_gh')||'{}')}catch(e){}
+['u','r','b','t'].forEach(k=>{if(cfg[k])$('#'+k).value=cfg[k]});
+const log=m=>$('#st').textContent=m;
+$('#sv').onclick=()=>{cfg={u:$('#u').value.trim(),r:$('#r').value.trim(),b:$('#b').value.trim()||'main',t:$('#t').value.trim()};localStorage.setItem('dh_gh',JSON.stringify(cfg));load()};
+const api=async(p,o={})=>{const r=await fetch(`https://api.github.com/repos/${cfg.u}/${cfg.r}/contents/${p}${o.q||''}`,{method:o.m||'GET',headers:{Authorization:'Bearer '+cfg.t,Accept:'application/vnd.github+json'},body:o.b?JSON.stringify(o.b):undefined});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.message||r.status);return j};
+const b64=s=>btoa(unescape(encodeURIComponent(s))),unb64=s=>decodeURIComponent(escape(atob(s.replace(/\n/g,''))));
+async function getCases(){try{const j=await api('cases.json',{q:'?ref='+cfg.b+'&t='+Date.now()});return{sha:j.sha,list:JSON.parse(unb64(j.content))}}catch(e){if(/not found/i.test(e.message))return{sha:null,list:[]};throw e}}
+const putCases=(list,sha,msg)=>api('cases.json',{m:'PUT',b:{message:msg,content:b64(JSON.stringify(list,null,1)),branch:cfg.b,...(sha?{sha}:{})}});
+const rd=f=>new Promise((ok,no)=>{const x=new FileReader();x.onload=()=>ok(x.result.split(',')[1]);x.onerror=no;x.readAsDataURL(f)});
+const shrink=f=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>{const s=Math.min(1,1600/Math.max(i.width,i.height)),c=document.createElement('canvas');c.width=i.width*s;c.height=i.height*s;c.getContext('2d').drawImage(i,0,0,c.width,c.height);c.toBlob(b=>ok(b),'image/jpeg',.85)};i.onerror=no;i.src=URL.createObjectURL(f)});
+async function load(){if(!cfg.u||!cfg.r||!cfg.t){$('#ls').textContent='اربط GitHub أول.';return}
+try{const {list}=await getCases();$('#ls').innerHTML=list.length?list.map((c,i)=>`<div class="row"><span>${c.t} <span class="m">· ${c.cat} · ${c.m.length} ملف</span></span><button data-d="${i}">حذف</button></div>`).join(''):'مفيش حالات لسه.';
+document.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>del(+b.dataset.d))}catch(e){$('#ls').textContent='خطأ: '+e.message}}
+async function del(i){if(!confirm('حذف الحالة نهائيًا؟'))return;try{log('جاري الحذف...');const {sha,list}=await getCases(),c=list[i];
+for(const m of c.m){try{const j=await api(m.u,{q:'?ref='+cfg.b});await api(m.u,{m:'DELETE',b:{message:'delete case file',sha:j.sha,branch:cfg.b}})}catch(e){}}
+list.splice(i,1);const g=await getCases();await putCases(list,g.sha,'delete case');log('تم الحذف. الموقع هيتحدّث خلال دقيقة أو اتنين.');load()}catch(e){log('خطأ: '+e.message)}}
+$('#go').onclick=async()=>{const fs=[...$('#fs').files];if(!fs.length)return log('اختار صور أو فيديو.');if(!cfg.t)return log('اربط GitHub أول.');
+$('#go').disabled=true;try{const id=Date.now().toString(36),m=[];let n=0;
+for(const f of fs){n++;log(`رفع ${n} من ${fs.length}...`);const vid=f.type.startsWith('video');if(vid&&f.size>25e6)throw new Error('الفيديو أكبر من 25 ميجا');
+const name=`cases/${id}-${n}.${vid?(f.name.split('.').pop()||'mp4').toLowerCase():'jpg'}`;
+const content=vid?await rd(f):await rd(await shrink(f));await api(name,{m:'PUT',b:{message:'add case file',content,branch:cfg.b}});m.push({k:vid?'v':'i',u:name})}
+log('تحديث قائمة الحالات...');const {sha,list}=await getCases();const cat=$('#cat').value,cnt=list.filter(c=>(c.cat||'').startsWith(cat)).length;
+list.push({t:$('#ti').value.trim()||('Case '+(cnt+1)),d:$('#de').value.trim(),cat,m});await putCases(list,sha,'add case');
+log('✔ تم. الحالة هتظهر على الموقع خلال دقيقة أو اتنين.');$('#fs').value='';$('#ti').value='';$('#de').value='';load()}catch(e){log('خطأ: '+e.message)}$('#go').disabled=false};
+load();
+</script></body></html>

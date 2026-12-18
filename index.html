@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Dent Hakiem</title>
+<meta name="claude:search" content="موقع عيادة أسنان Dent Hakiem بالعربي والإنجليزي: تسجيل مريض جديد، أرشيف حالات بالصور والفيديو، ولوحة خاصة بالدكتور بخريطة أسنان Palmer للكبار والأطفال. Bilingual dental clinic intake, cases archive and Palmer tooth chart.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d1b24">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<style>
+:root{--bg:#f4f7f8;--card:#fff;--tx:#14242c;--mu:#5d7079;--pr:#17627d;--ac:#b48a3c;--bd:#d6e0e4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1a20;--card:#172830;--tx:#e8f0f3;--mu:#9db1ba;--pr:#4fb3d0;--ac:#d9b25f;--bd:#2a3f49}}
+:root[data-theme="dark"]{--bg:#0f1a20;--card:#172830;--tx:#e8f0f3;--mu:#9db1ba;--pr:#4fb3d0;--ac:#d9b25f;--bd:#2a3f49}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Tahoma,"Segoe UI",Arial,sans-serif;line-height:1.6}
+header{display:flex;align-items:center;gap:12px;padding:10px 16px;background:var(--card);border-bottom:3px solid var(--ac);flex-wrap:wrap}
+header h1{margin:0;font-size:20px;color:var(--pr)}nav{display:flex;gap:6px;margin-inline-start:auto;flex-wrap:wrap}
+button,.btn{font:inherit;border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:7px 14px;border-radius:8px;cursor:pointer}
+button.on,button.pri{background:var(--pr);color:#fff;border-color:var(--pr)}
+main{max-width:1000px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px;margin-bottom:14px}
+h2{margin:0 0 10px;font-size:17px;color:var(--pr)}h3{margin:10px 0 4px;font-size:14px;color:var(--ac)}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+label{display:block;font-size:13px;color:var(--mu)}
+input,select,textarea{width:100%;font:inherit;padding:8px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx)}
+.chk{display:flex;flex-wrap:wrap;gap:8px}.chk label{display:flex;align-items:center;gap:4px;color:var(--tx);background:var(--bg);border:1px solid var(--bd);padding:4px 10px;border-radius:20px}
+.chk input{width:auto}
+.row{display:flex;gap:2px;justify-content:center;direction:ltr;flex-wrap:nowrap}
+.tw{display:flex;flex-direction:column;align-items:center;padding:2px;border:2px solid transparent;border-radius:8px;background:none;min-width:0}
+.tw.sel{border-color:var(--ac);background:var(--bg)}.tw.mid{margin-right:10px}.row.lo .tw{flex-direction:column-reverse}
+.pl{display:inline-block;min-width:18px;text-align:center;padding:0 3px;font-size:12px;font-weight:700;color:var(--tx)}
+.q-UR{border-bottom:2px solid;border-right:2px solid}.q-UL{border-bottom:2px solid;border-left:2px solid}.q-LR{border-top:2px solid;border-right:2px solid}.q-LL{border-top:2px solid;border-left:2px solid}
+.hr{height:2px;background:var(--tx);opacity:.4;margin:4px 0}
+.cw>div{min-width:0}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;margin-inline-end:6px;vertical-align:middle;border:1px solid var(--bd)}
+.cases{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.cases img,.cases video{width:100%;border-radius:8px;margin-top:6px}
+table{width:100%;border-collapse:collapse;font-size:13px;display:block;overflow-x:auto}td,th{border:1px solid var(--bd);padding:5px 8px;text-align:center;white-space:nowrap}
+.mu{color:var(--mu);font-size:13px}.hide{display:none!important}
+#toast{position:fixed;bottom:calc(16px + env(safe-area-inset-bottom,0px));inset-inline:16px;margin:auto;max-width:420px;background:var(--pr);color:#fff;padding:10px;border-radius:8px;text-align:center}
+.tp{font-size:9px;min-height:11px;color:var(--ac);font-weight:700}.tw{position:relative}
+.fold{text-align:center;width:100%}.al{background:#fff3cd;color:#664d03;border:1px solid #ffda6a;padding:6px 10px;border-radius:8px;margin:4px 0;font-size:13px}
+.bc button{padding:3px 10px;margin:2px}
+.row{gap:1px}.row .tw{flex:1 1 0;max-width:46px;padding:1px;overflow:hidden}.tw svg{width:100%;height:auto}.row .pl{font-size:10px;min-width:0;padding:0 1px}.tw.mid{margin-right:5px}.tp{font-size:8px}
+.hero{text-align:center;background:linear-gradient(145deg,#12324a,#0e2230);border:1px solid #1f4a63;border-radius:22px;padding:22px 16px;margin-bottom:14px;color:#e8f0f3}
+.hero h1{margin:0;font-size:34px;background:linear-gradient(90deg,#3de0c4,#d9b25f);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero .dn{font-size:20px;margin:10px 0 14px}.pill{display:inline-block;border:1px solid #d9b25f;color:#d9b25f;border-radius:30px;padding:8px 22px;background:rgba(0,0,0,.2)}
+.hero i{display:block;width:120px;height:3px;margin:14px auto 0;border-radius:3px;background:linear-gradient(90deg,#3de0c4,#d9b25f)}
+.lk{display:flex;align-items:center;gap:14px;width:100%;text-align:start;background:linear-gradient(145deg,#12324a,#0f2837);border:1px solid #1f4a63;border-radius:18px;padding:16px;margin-bottom:12px;color:#e8f0f3}
+.lk .ic{width:56px;height:56px;flex:none;border-radius:14px;border:1px solid #2b7f86;background:rgba(61,224,196,.12);display:grid;place-items:center;font-size:26px}
+.lk b{flex:1;font-size:18px}.lk small{color:#9db1ba}.lk .ch{opacity:.7;font-size:26px}
+.qrc{background:linear-gradient(145deg,#12324a,#0e2230);border:1px solid #1f4a63;border-radius:22px;padding:18px;text-align:center;color:#e8f0f3;margin-bottom:8px}
+.qrc .q{width:min(100%,300px);margin:auto;background:#fff;padding:14px;border-radius:22px;border:3px solid #b48a3c}
+body{--bg:#0d1b24;--card:#122a39;--tx:#e8f0f3;--mu:#9db1ba;--pr:#4fd0d6;--ac:#d9b25f;--bd:#23485c;background:radial-gradient(1100px 600px at 50% -10%,#17425d 0,#0d1b24 62%) fixed}
+.card{background:linear-gradient(145deg,#12324a,#0f2837);border-color:#1f4a63;border-radius:18px}
+header{background:linear-gradient(90deg,#0f2837,#12324a)}header img,header h1{cursor:pointer}
+button.pri,button.on,.btn.pri{background:var(--pr);color:#06222c;border-color:var(--pr);font-weight:700}
+.btn{display:inline-block;text-decoration:none}
+.lk small{display:block;font-weight:400;font-size:13px;color:#9db1ba}
+.cases{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}.fold{padding:22px 10px;background:linear-gradient(145deg,#12324a,#0f2837);color:var(--tx);cursor:pointer}.fold .fi{font-size:38px}
+.tw{overflow:visible!important}.row .tw svg{overflow:visible}
+.pl2{width:100%;text-align:start;margin-bottom:6px}
+.tbig{width:150px;margin:6px auto}
+.ok{background:#1f7a4d;color:#fff;border-radius:20px;padding:3px 12px;font-size:14px;white-space:nowrap}.al2{display:flex;justify-content:space-between;align-items:center;padding:4px 0;border-bottom:1px solid var(--bd)}
+</style>
+</head>
+<body>
+<header>
+<img src="data:image/png;base64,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" alt="MH Dent Hakiem" height="52" style="height:52px;width:auto">
+<h1>Dent Hakiem</h1>
+<nav><button data-v="home"></button><button data-v="new-patient"></button><button data-v="cases"></button><button id="lg"></button></nav>
+</header>
+<main id="app"></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script id="data" type="application/json">{"cases":[]}</script>
+<script>
+// ===== إعدادات العيادة: عدّل هنا =====
+const CLINIC={phone:"201287897609",address:["",""],hours:["",""],map:""};
+const DOC_PHONE=CLINIC.phone;
+const SITE=location.href.split("#")[0].split("?")[0];const MODE="web";
+const D=JSON.parse(document.getElementById('data').textContent);
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L='ar';try{L=localStorage.getItem('dh_l')||'ar'}catch(e){}
+const T={
+'new-patient':['مريض جديد','New Patient'],cases:['الأرشيف · Cases','Cases Archive'],doctor:['لوحة الدكتور','Doctor'],
+pd:['البيانات الشخصية','Personal data'],n:['اسم المريض','Patient name'],fa:['اسم الأب','Father name'],bd:['تاريخ الميلاد','Date of birth'],nid:['الرقم القومي','National ID'],sx:['النوع','Gender'],male:['ذكر','Male'],female:['أنثى','Female'],ph:['رقم الموبايل','Mobile'],ad:['العنوان','Address'],jb:['الوظيفة','Job'],
+mh:['التاريخ المرضي','Medical history'],chr:['الأمراض المزمنة (اختر المرض لتظهر أشهر أدويته)','Chronic diseases (tick one to see its common drugs)'],oth:['أدوية أخرى / ملاحظات','Other medications / notes'],
+dm:['سكر','Diabetes'],htn:['ضغط','Hypertension'],anti:['سيولة دم','Blood thinners'],heart:['قلب','Heart disease'],asth:['ربو','Asthma'],epi:['صرع','Epilepsy'],thy:['غدة درقية','Thyroid'],kid:['كلى','Kidney disease'],liv:['كبد','Liver disease'],preg:['حمل','Pregnancy'],alg:['حساسية دواء','Drug allergy'],
+dh:['التاريخ السني','Dental history'],fill:['حشوات','Fillings'],ext:['خلع','Extractions'],pro:['تركيبات','Prosthetics'],rct:['علاج عصب','Root canal'],orth:['تقويم','Orthodontics'],scal:['تنظيف سابق','Previous cleaning'],det:['تفاصيل','Details'],
+cc:['الشكوى الرئيسية','Chief complaint'],why:['سبب الزيارة','Reason for visit'],pain:['ألم','Pain'],swell:['ورم','Swelling'],clean:['تنضيف','Cleaning'],prost:['تركيب','Prosthesis'],impl:['زراعة','Implant'],cdesc:['وصف الشكوى','Description'],loc:['السن / مكان الشكوى','Tooth / location'],trig:['محفزات الألم','Pain triggers'],cold:['برودة','Cold'],hot:['سخونة','Hot'],sweet:['حلويات','Sweets'],chew:['مضغ','Chewing'],night:['بالليل','At night'],spont:['تلقائي','Spontaneous'],sev:['شدة الألم','Pain severity'],
+send:['إرسال وحجز موعد عبر واتساب','Submit & book via WhatsApp'],ready:['تم تجهيز بياناتك ✔','Your data is ready ✔'],mycode:['كودك المبدئي','Your provisional code'],sn:['يكتمل الكود برقم الدخول من العيادة','The clinic adds your entry number'],wa:['اضغط الزر وابعت الرسالة على واتساب لتأكيد التسجيل وتحديد الموعد.','Tap the button and send the message on WhatsApp to confirm and book.'],openwa:['فتح واتساب وإرسال','Open WhatsApp & send'],hello:['بياناتك المسجلة','Your registered data'],
+pub:['روابط للمرضى والناس','Links to share'],lp:['رابط مريض جديد','New patient link'],lc:['رابط الأرشيف','Cases link'],copy:['نسخ','Copy'],copied:['تم النسخ','Copied'],
+imp:['استيراد مريض من رسالة واتساب','Import patient from WhatsApp message'],paste:['الصق رسالة المريض هنا','Paste the patient message here'],add:['إضافة','Add'],bad:['الرسالة غير صحيحة','Invalid message'],dup:['المريض موجود بالفعل','Patient already exists'],
+pts:['المرضى','Patients'],sq:['ابحث بالاسم أو الكود أو الموبايل أو الرقم القومي','Search name, code, mobile or national ID'],nores:['لا توجد نتائج','No results'],code:['كود المريض','Patient code'],no:['رقم الدخول','Entry no.'],
+dis:['الأمراض والأدوية','Diseases & drugs'],hist:['تاريخ سني','Dental history'],qs:['أسئلة الشكوى','Complaint questions'],
+chart:['خريطة الأسنان · Palmer','Tooth chart · Palmer'],adult:['كبار','Adult'],child:['أطفال','Child'],pick:['اضغط على سن لتحديد حالته','Tap a tooth to set its condition'],tooth:['رقم السن (Palmer)','Tooth (Palmer)'],canals:['عدد القنوات','Canals'],wl:['الطول (مم)','Length (mm)'],ptype:['نوع التركيبة','Restoration type'],cost:['التكلفة','Cost'],paid:['المدفوع','Paid'],imgs:['أشعة / صور السن','X-rays / photos'],
+sOk:['سليم','Healthy'],sCar:['تسوس بسيط','Simple caries'],sDeep:['تسوس عميق (عصب)','Deep caries (RCT)'],sRct:['معمول له عصب سابقًا','Previous root canal'],sCrown:['طربوش','Crown'],sBr:['تركيبة','Prosthesis / bridge'],sExt:['خلع','Extracted'],sImpl:['زراعة','Implant'],sImp:['ضرس عقل مدفون','Impacted wisdom tooth'],sCalc:['جير وتراكمات','Calculus'],
+tt:['جدول الأسنان','Teeth table'],st:['الحالة','Status'],tot:['الإجمالي','Total'],rem:['المتبقي','Remaining'],save:['حفظ','Save'],saved:['تم الحفظ','Saved'],fail:['تعذر الحفظ','Save failed'],note:['اكتب التكلفة المتفق عليها مع المريض والمبلغ المدفوع (بالجنيه)','Enter the agreed cost and the amount paid (EGP)'],
+only:['هذه الصفحة للدكتور فقط. سجّل الدخول بحسابك على claude.ai.','Doctor only. Sign in with your claude.ai account.'],
+addc:['إضافة حالة','Add a case'],ctitle:['العنوان (اختياري، تلقائي Case N)','Title (optional, auto Case N)'],cdsc:['الوصف','Description'],files:['صور / فيديوهات','Photos / videos'],publish:['نشر الحالة','Publish case'],del:['حذف','Delete'],nocase:['لا توجد حالات بعد','No cases yet'],need:['اختر صورة أو فيديو','Choose a photo or video'],up:['جاري الرفع...','Uploading...'],upf:['فشل الرفع','Upload failed'],
+pfm:['PFM','PFM'],zir:['زيركون Zirconia','Zirconia'],emax:['إيماكس E.max','E.max']};
+Object.assign(T,{
+mycode:['كود المريض','Patient code'],sn:['احتفظ بالكود عند التواصل مع العيادة','Keep this code when contacting the clinic'],
+nrm:['سليم (Normal)','Normal'],bf:['رضاعة','Breastfeeding'],pregM:['شهور الحمل','Pregnancy month'],bfY:['سن الطفل: سنين','Child age: years'],bfM:['شهور','months'],
+sg:['العمليات الجراحية','Surgeries'],sg1:['عملية قلب مفتوح','Open-heart surgery'],sg2:['قسطرة / دعامة','Cardiac cath / stent'],sg3:['تغيير صمام','Valve replacement'],sg4:['جهاز تنظيم ضربات القلب','Pacemaker'],sg5:['عملية جراحية أخرى','Other surgery'],sgd:['تفاصيل العمليات وتواريخها','Surgery details & dates'],
+labs:['تحاليل سابقة','Previous lab tests'],l1:['سكر تراكمي HbA1c','HbA1c'],l2:['سيولة INR','INR'],l3:['غدة TSH','TSH'],l4:['ضغط (قراءات)','BP readings'],l5:['تحاليل أخرى','Other labs'],labn:['اختر التحاليل اللي معاك، وبعد الإرسال ابعت صورها على واتساب في نفس المحادثة (الرفع المباشر هنا غير متاح للزوار).','Tick the labs you have, then send their photos in the same WhatsApp chat after submitting (direct upload is not available to visitors).'],
+age:['السن','Age'],yrs:['سنة','yrs'],mon:['شهر','mo'],labup:['تحاليل المريض (صور)','Patient labs (photos)'],al:['تنبيهات طبية','Medical alerts'],
+ccat:['القسم','Category'],cond:['حالة السن','Tooth condition'],plan:['خطة العلاج','Treatment plan'],tNone:['بدون','None'],tFill:['حشو','Filling'],tRct:['حشو عصب','Root canal (RCT)'],tExt:['خلع','Extraction'],tPro:['تركيب','Prosthesis'],tImpl:['زراعة','Implant'],
+fcomp:['كومبوزيت','Composite'],famal:['ملغم','Amalgam'],fgic:['جلاس أيونومر','GIC'],fm:['نوع الحشو','Filling material'],ctype:['نوع الطربوش/التركيبة السابقة','Previous crown/prosthesis type'],cshape:['C-shaped canal','C-shaped canal'],imtype:['نوع الزراعة (Implant type)','Implant type'],
+sCar:['تسوس','Caries'],sDeep:['تسوس عميق (عصب)','Deep caries (RCT)'],sRct:['حشو عصب سابق','Previous RCT'],sFill:['حشو سابق','Previous filling'],sCrown:['طربوش سابق','Previous crown'],sBr:['تركيبة سابقة','Previous prosthesis'],sExt:['مخلوع','Missing / extracted'],sBad:['مدمر تمامًا','Badly decayed'],
+gq:['أسئلة اللثة والنزيف','Gum & bleeding questions'],qa:['أسئلة (اضغط لو نعم)','Questions (tick if yes)']});
+Object.assign(T,{more:['عرض المزيد','Show more'],delp:['حذف ملف المريض','Delete patient file'],delq:['تأكيد حذف الملف نهائيًا؟','Delete this file permanently?'],yes:['نعم، احذف','Yes, delete'],no:['إلغاء','Cancel'],deld:['تم حذف الملف','File deleted'],mgc:['لإضافة حالات للأرشيف افتح رابط المرضى وأنت مسجّل دخول بحسابك.','To add cases, open the patients link while signed in to your account.'],lp:['رابط المرضى (مريض جديد + الأرشيف)','Patients link (New patient + Cases)'],lc:['رابط الأرشيف فقط','Cases-only link']});
+Object.assign(T,{imp:['Patient','Patient'],lp:['المرضى','Patients'],lc:['الأرشيف','Cases'],dn:['د. مصطفى عبدالحكيم','Dr. Mustafa Abdelhakim'],nv:['الجلسة القادمة','Next visit'],nvt:['الساعة','Time'],copied:['تم نسخ الرابط','Link copied'],qrp:['امسح الرمز لفتح رابط المرضى','Scan to open the patients link']});
+function wd(d){try{return new Date(d+'T12:00').toLocaleDateString(L==='ar'?'ar-EG':'en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}catch(e){return d}}
+Object.assign(T,{home:['الرئيسية','Home'],tag:['عيادة أسنان متكاملة','Complete dental clinic'],hs1:['سجّل بياناتك الطبية واحجز موعدك','Register your details and book a visit'],hs2:['شاهد نتائج حالاتنا بالصور والفيديو','See our cases with photos & videos'],hs3:['خاص بالدكتور فقط','Doctor access only'],contact:['تواصل معنا على واتساب','Chat with us on WhatsApp'],
+mgc:['لإضافة حالات افتح الأرشيف وأنت مسجّل دخول بحسابك.','To add cases, open Cases while signed in.'],
+hab:['عادات وتاريخ سني إضافي','Habits & extra dental info'],smk:['تدخين','Smoking'],shs:['شيشة','Shisha'],brx:['صرير الأسنان','Teeth grinding'],nail:['قضم الأظافر','Nail biting'],mth:['تنفس من الفم','Mouth breathing'],swt:['سكريات كتير','Frequent sweets'],lv:['آخر زيارة لدكتور أسنان','Last dental visit'],lvh:['مثال: من 6 شهور','e.g. 6 months ago'],brs:['مرات التفريش يوميًا','Brushing per day'],anx:['الخوف من الأسنان','Dental anxiety'],ax0:['مفيش','None'],ax1:['متوسط','Moderate'],ax2:['شديد','Severe'],ec:['شخص للطوارئ (اسم + موبايل)','Emergency contact (name + mobile)'],cons:['أوافق على تسجيل بياناتي واستخدامها في علاجي','I agree to my data being recorded and used for my treatment'],
+sRem:['جذر متبقي','Remaining root'],sPon:['عنصر معلّق Pontic','Pontic'],sImp:['ضرس عقل مدفون','Impacted tooth'],sImpl:['زراعة','Implant'],sBr:['جسر Bridge','Bridge'],sCrown:['طربوش سابق','Previous crown'],sFill:['حشو سابق','Previous filling'],sBad:['مدمر تمامًا','Badly decayed'],sExt:['مخلوع','Extracted'],
+tFill:['حشو','Filling'],tRct:['حشو عصب','Root canal (RCT)'],tPost:['دعامة Post & Core','Post & core'],tCrown:['طربوش','Crown'],tBridge:['جسر','Bridge'],tExt:['خلع','Extraction'],tImpl:['زراعة','Implant'],tVen:['فينير','Veneer'],tInlay:['إنلاي / أونلاي','Inlay / onlay'],tPulp:['علاج لب (أطفال)','Pulp therapy (child)'],tSeal:['سادّ شقوق / فلورايد','Sealant / fluoride'],tObs:['متابعة','Observation'],
+done:['تم التنفيذ','Done'],mat:['المادة','Material'],surf:['الأسطح','Surfaces'],ptyp:['نوع الدعامة','Post type'],pfib:['فايبر','Fiber'],pmet:['معدن','Metal'],pcast:['مصبوب','Cast'],metal:['معدن','Metal'],units:['عدد وحدات الجسر','Bridge units'],xtype:['نوع الخلع','Extraction type'],xsim:['خلع بسيط','Simple'],xsur:['خلع جراحي','Surgical'],brand:['شركة الزراعة','Implant brand'],imodel:['نوع / موديل الزرعة','Implant type / model'],isize:['القطر × الطول','Diameter × length'],
+vporc:['بورسلين','Porcelain'],vcomp:['كومبوزيت','Composite'],vemax:['إيماكس','E.max'],icer:['سيراميك','Ceramic'],icomp:['كومبوزيت','Composite'],igold:['ذهب','Gold'],pulpo:['سحب لب جزئي Pulpotomy','Pulpotomy'],pulpe:['سحب لب كلي Pulpectomy','Pulpectomy'],seal:['سادّ شقوق','Sealant'],fluo:['فلورايد','Fluoride'],none:['بدون','None'],
+ctype:['مادة الطربوش / الجسر','Crown / bridge material'],ictype:['تاج الزراعة','Implant crown'],fcol:['لون الحشو السابق','Previous filling'],fw:['أبيض (تجميلي)','White (composite)'],fb:['أسود / بلاتين (ملغم)','Black / platinum (amalgam)'],back:['رجوع للمريض','Back to patient'],plsum:['ملخص خطة العلاج','Treatment plan summary'],dnote:['ملاحظات الدكتور','Doctor notes'],call:['اتصال','Call'],tcost:['تكلفة السن','Tooth cost']});
+const ICO={rest:'🦷',pro:'👑',scal:'✨',impl:'🔩',ortho:'😁',rct:'🩺',op:'🪥',est:'💎',zir:'⚪',pfm:'🟤',ant:'🔼',post:'🔽'};
+Object.assign(T,{pref:['الموعد المناسب ليك','Your preferred appointment'],d0:['السبت','Sat'],d1:['الأحد','Sun'],d2:['الاثنين','Mon'],d3:['الثلاثاء','Tue'],d4:['الأربعاء','Wed'],d5:['الخميس','Thu'],d6:['الجمعة','Fri'],ptm:['صباحًا','Morning'],pte:['مساءً','Evening'],src:['عرفتنا منين؟','How did you hear about us?'],sr1:['سوشيال ميديا','Social media'],sr2:['صديق / قريب','Friend / relative'],sr3:['بحث جوجل','Google search'],sr4:['مررت بالعيادة','Passed by the clinic'],sr5:['أخرى','Other'],
+tips:['نصائح لصحة أسنانك','Tips for healthy teeth'],inst:['ثبّت التطبيق على موبايلك','Install the app on your phone'],callu:['اتصل بنا','Call us'],addr:['العنوان','Address'],hrs:['مواعيد العمل','Working hours'],mapb:['افتح الخريطة','Open map']});
+Object.assign(T,{les:['آفة ذروية','Periapical lesion'],les0:['لا يوجد','None'],lesA:['خراج Abscess','Abscess'],lesG:['جرانيولوما Granuloma','Granuloma'],lesC:['كيس Cyst','Cyst'],tApic:['جراحة ذروية Apicoectomy','Apicoectomy'],lsz:['حجم الآفة (مم)','Lesion size (mm)'],fv:['تاريخ أول زيارة','First visit'],pubok:['موافقة المريض على نشر صور حالته في الأرشيف (بدون اسم)','Patient agrees to share case photos in the archive (no name)'],pubok2:['أوافق (اختياري) على نشر صور حالتي في الأرشيف بدون ذكر اسمي','I agree (optional) to share my case photos in the archive without my name'],
+settled:['الحساب خالص','Paid in full'],disc:['خصم','Discount'],net:['الصافي','Net'],addpay:['إضافة دفعة','Add payment'],pdate:['تاريخ الدفع','Payment date'],pamt:['المبلغ','Amount'],pays:['الدفعات','Payments'],notes:['ملاحظات','Notes'],upc:['الجلسات القادمة','Upcoming visits'],
+arch:['القسم في الأرشيف','Archive folder'],archb:['نشر صور السن في الأرشيف','Share tooth photos to the archive'],archn:['تأكد إن الصورة مفيهاش اسم المريض. بتتنقل للقسم المناسب حسب العلاج.','Make sure the image shows no patient name. It goes to the matching folder.'],archc:['المريض لم يوافق على النشر. اضغط مرة تانية للتأكيد','No consent yet. Tap again to confirm'],noimg:['مفيش صور جديدة للنشر','No new photos to share'],pend:['صورة جاهزة للنشر في الأرشيف (بموافقة المرضى)','photo(s) ready for the archive (consented patients)'],pubn:['نشر الكل','Publish all'],
+exam:['الفحص الإكلينيكي','Clinical exam'],dxpu:['تشخيص اللب','Pulp diagnosis'],dxpa:['تشخيص حول الذروة','Periapical diagnosis'],perc:['ألم عند النقر Percussion','Percussion tender'],palp:['ألم عند الجس Palpation','Palpation tender'],mob:['درجة الحركة','Mobility'],cold:['اختبار البرودة','Cold test'],pdp:['عمق الجيب (مم)','Probing depth (mm)'],
+pu0:['لب سليم','Normal pulp'],pu1:['التهاب لب عكوس','Reversible pulpitis'],pu2:['التهاب لب غير عكوس','Irreversible pulpitis'],pu3:['نخر لب','Pulp necrosis'],pu4:['معالج عصبيًا سابقًا','Previously treated'],pa0:['سليم','Normal'],pa1:['التهاب حاد حول الذروة','Acute apical periodontitis'],pa2:['خراج حاد','Acute apical abscess'],pa3:['خراج مزمن / آفة','Chronic apical abscess / lesion'],cd0:['طبيعي','Normal'],cd1:['حساس وبيهدى بسرعة','Sensitive, quick relief'],cd2:['يستمر بعد زوال المؤثر','Lingers'],cd3:['مفيش استجابة','No response'],m0:['0 (ثابت)','0 (firm)'],m1:['I','I'],m2:['II','II'],m3:['III','III'],
+hintrct:['💡 التشخيص يرجّح الحاجة لعلاج عصب','💡 Diagnosis suggests root canal treatment'],hintfill:['💡 لب عكوس: غالبًا يكفي حشو','💡 Reversible pulpitis: a filling is usually enough'],
+bt:['فصيلة الدم','Blood type'],alg2:['حساسية معروفة','Known allergies'],al1:['بنسلين','Penicillin'],al2:['مخدر موضعي','Local anesthetic'],al3:['لاتكس','Latex'],al4:['أسبرين / مسكنات','Aspirin / NSAIDs'],al5:['سلفا','Sulfa'],
+stat1:['المرضى','Patients'],stat2:['زيارات اليوم','Visits today'],stat3:['مستحقات','Dues'],fest:['حشو تجميلي Esthetic','Esthetic composite']});
+const tnet=s=>tcost(s)-(+s.disc||0);
+const tpaid=s=>(s.pay||[]).reduce((a,x)=>a+(+x.a||0),0)+(+s.paid||0);
+const trem=s=>tnet(s)-tpaid(s);
+const settled=s=>tnet(s)>0&&trem(s)<=0;
+function visits(){const td=new Date().toISOString().slice(0,10),a=[];P.forEach(p=>Object.entries(p.teeth||{}).forEach(([k,s])=>{if(s.nv&&s.nv>=td)a.push({p,k,nv:s.nv,nt:s.nt||''})}));return a.sort((x,y)=>(x.nv+x.nt).localeCompare(y.nv+y.nt))}
+const nvOf=p=>{const a=visits().filter(v=>v.p===p);return a.length?a[0].nv:''};
+function nextList(){const a=visits().slice(0,10);if(!a.length)return '';return `<div class="card"><h2>📅 ${t('upc')}</h2>${a.map(v=>`<div class="al2"><span>${esc(wd(v.nv))}${v.nt?' · '+esc(v.nt):''}</span><span><b>${esc(v.p.n)} ${esc(v.p.fa)}</b> · ${v.k}</span></div>`).join('')}</div>`}
+function stats(){const td=new Date().toISOString().slice(0,10),vt=visits().filter(v=>v.nv===td).length,dues=P.reduce((a,p)=>a+Object.values(p.teeth||{}).reduce((b,x)=>b+Math.max(0,trem(x)),0),0);
+const c=(l,v)=>`<div class="card" style="text-align:center;margin:0"><div class="mu">${l}</div><b style="font-size:26px">${v}</b></div>`;return `<div class="g" style="margin-bottom:12px">${c(t('stat1'),P.length)}${c(t('stat2'),vt)}${c(t('stat3'),dues)}</div>`}
+function autoCat(k,s){const pn=s.pl||{},y=ty(k);if(pn.tImpl)return 'impl';if(pn.tRct)return (y==='I'||y==='C')?'rest/rct/ant':'rest/rct/post';
+if(pn.tCrown||pn.tBridge){const m=(pn.tCrown||pn.tBridge).m;return (m==='zir'||m==='emax')?'pro/zir':'pro/pfm'}
+if(pn.tVen)return 'rest/est';if(pn.tFill)return pn.tFill.m==='fest'?'rest/est':'rest/op';if(pn.tInlay)return 'rest/op';return ''}
+const archDesc=(k,s)=>Object.keys(s.pl||{}).map(z=>t(z)).join(' + ');
+function archAdd(items){items.forEach(it=>{const n=cnt(it.cat)+1;D.cases.push({t:'Case '+n,d:it.desc,cat:it.cat,m:it.urls.map(u=>({k:'i',u}))})});try{location.hash='doctor'}catch(e){}publish()}
+function pendItems(){const r=[];P.forEach(p=>{if(!p.po)return;Object.entries(p.teeth||{}).forEach(([k,x])=>{const u=(x.img||[]).filter(z=>!(x.pubd||[]).includes(z)),c=autoCat(k,x);if(u.length&&c)r.push({p,k,x,cat:c,urls:u})})});return r}
+function pendHTML(){const n=pendItems().reduce((a,x)=>a+x.urls.length,0);return n?`<div class="card"><h2>🗂️ ${n} ${t('pend')}</h2><button class="pri" id="pubAll">${t('pubn')}</button></div>`:''}
+async function pubAll(){const it=pendItems();for(const x of it){x.x.pubd=[...(x.x.pubd||[]),...x.urls];await saveP(x.p,1)}archAdd(it.map(x=>({cat:x.cat,desc:archDesc(x.k,x.x),urls:x.urls})))}
+function exam(s){const d=s.dx||{};const o=(id,a)=>`<label>${t(id)}<select data-dx="${id}"><option value="">—</option>${a.map(x=>`<option value="${x}" ${d[id]===x?'selected':''}>${t(x)}</option>`).join('')}</select></label>`;
+const h=['pu2','pu3'].includes(d.dxpu)?t('hintrct'):d.dxpu==='pu1'?t('hintfill'):'';
+return `<h3>${t('exam')}</h3><div class="g">${o('dxpu',['pu0','pu1','pu2','pu3','pu4'])}${o('dxpa',['pa0','pa1','pa2','pa3'])}${o('cold',['cd0','cd1','cd2','cd3'])}${o('mob',['m0','m1','m2','m3'])}<label>${t('pdp')}<input data-dx="pdp" value="${esc(d.pdp||'')}"></label></div><div class="chk" style="margin-top:8px"><label><input type="checkbox" data-dx="perc" ${d.perc?'checked':''}>${t('perc')}</label><label><input type="checkbox" data-dx="palp" ${d.palp?'checked':''}>${t('palp')}</label></div>${h?`<div class="al">${h}</div>`:''}`}
+function acc(s){const pay=s.pay||[],today=new Date().toISOString().slice(0,10);
+return `<h3>${t('tcost')}: ${tcost(s)}</h3><div class="g"><label>${t('disc')}<input type="number" data-s="disc" value="${esc(s.disc??'')}"></label><label>${t('net')}<input readonly value="${tnet(s)}"></label></div>
+<h3>${t('pays')}</h3>${pay.map((x,i)=>`<div class="al2"><span>${esc(x.d)} — <b>${esc(x.a)}</b></span><button data-dp="${i}">✕</button></div>`).join('')}
+<div class="g" style="margin-top:6px"><label>${t('pamt')}<input type="number" id="pa_a"></label><label>${t('pdate')}<input type="date" id="pa_d" value="${today}"></label></div><button id="pa_b" style="margin-top:6px">${t('addpay')}</button>
+<p style="font-size:18px">${t('paid')}: <b>${tpaid(s)}</b> · ${t('rem')}: <b>${trem(s)}</b> ${settled(s)?`<span class="ok">✔ ${t('settled')}</span>`:''}</p>
+<div class="g"><label>📅 ${t('nv')}<input type="date" data-s="nv" value="${esc(s.nv||'')}"></label><label>${t('nvt')}<input type="time" data-s="nt" value="${esc(s.nt||'')}"></label></div>${s.nv?`<p><b>📅 ${esc(wd(s.nv))}</b>${s.nt?' · '+esc(s.nt):''}</p>`:''}
+<label>${t('notes')}<textarea data-s="note" rows="3">${esc(s.note||'')}</textarea></label>`}
+const QY={cold:['ألم مع الساقع','Pain with cold'],sweet:['ألم مع السكريات','Pain with sweets'],hot:['ألم مع الساخن','Pain with hot'],spont:['ألم تلقائي','Spontaneous pain'],night:['ألم بالليل (يصحّيه)','Night pain (wakes him)'],bite:['ألم مع العض أو الضغط','Pain on biting / pressure'],ling:['الألم يستمر بعد زوال المؤثر','Lingers after stimulus'],rad:['الألم ينتشر للأذن أو الرأس','Radiates to ear / head'],anal:['بيهدى بمسكن','Relieved by analgesic'],
+sface:['تورم في الوجه','Facial swelling'],spus:['صديد أو طعم مر','Pus / bad taste'],sfev:['سخونية','Fever'],sswal:['صعوبة في البلع','Difficulty swallowing'],sopen:['صعوبة في فتح الفم','Trismus'],sabx:['أخذ مضاد حيوي','Took antibiotics'],sfist:['ورم صغير بيطلع وينزل على اللثة','Recurrent gum boil'],
+gbr:['نزيف مع التفريش','Bleeds on brushing'],gsp:['نزيف تلقائي','Spontaneous bleeding'],god:['ريحة فم','Bad breath'],gmo:['حركة في الأسنان','Tooth mobility'],grc:['انحسار اللثة','Gum recession'],gpn:['ألم في اللثة','Gum pain'],gsn:['حساسية في الأسنان','Sensitivity'],gsm:['مدخن','Smoker']};
+const PY=['cold','sweet','hot','spont','night','bite','ling','rad','anal'],SY=['sface','spus','sfev','sswal','sopen','sabx','sfist'],GY=['gbr','gsp','god','gmo','grc','gpn','gsn','gsm'];
+const QM={pain:{y:[PY]},swell:{y:[PY,SY]},clean:{y:[GY]},prost:{y:[]},impl:{y:[]}};
+const QT={pain:[['مدة الألم؟','Pain duration?'],['وصف الألم (حاد / مبهم / نابض)','Character (sharp / dull / throbbing)']],swell:[['مكان الورم؟','Swelling location?'],['من إمتى بدأ؟','Since when?'],['مدة الألم؟','Pain duration?']],clean:[['آخر تنظيف إمتى؟','Last cleaning?'],['بتفرش كام مرة في اليوم؟','Brushing frequency?']],prost:[['الأسنان المفقودة؟','Missing teeth?'],['تركيبة قديمة؟','Old prosthesis?'],['توقعات المريض؟','Expectations?']],impl:[['مدة فقد السن؟','Time since tooth loss?'],['أمراض عظام أو سيولة؟','Bone disease / blood thinners?'],['تدخين؟','Smoking?']]};
+const t=k=>(T[k]||[k,k])[L==='ar'?0:1];
+const QS={pain:[['الألم تلقائي ولا بمحفز؟','Spontaneous or provoked?'],['بيصحيك من النوم؟','Wakes you at night?'],['مدة الألم؟','Duration?'],['بيهدى بمسكن؟','Relieved by analgesics?']],swell:[['مكان الورم؟','Swelling location?'],['فيه صديد؟','Any pus?'],['فيه سخونية؟','Fever?'],['صعوبة بلع أو فتح الفم؟','Trouble swallowing / opening?']],clean:[['نزيف لثة؟','Gum bleeding?'],['ريحة فم؟','Bad breath?'],['آخر تنظيف إمتى؟','Last cleaning?']],prost:[['الأسنان المفقودة؟','Missing teeth?'],['تركيبة قديمة؟','Old prosthesis?'],['توقعات المريض؟','Expectations?']],impl:[['مدة فقد السن؟','Time since tooth loss?'],['أمراض عظام أو سيولة؟','Bone disease / blood thinners?'],['تدخين؟','Smoking?']]};
+const DIS={nrm:[],dm:['جلوكوفاج (ميتفورمين)','ديامايكرون (جليكلازيد)','أماريل (جليميبيريد)','يوجلوكون (جليبنكلاميد)','جانوفيا (سيتاجليبتين)','جالفس (فيلداجليبتين)','جارديانس (إمباجليفلوزين)','فورسيجا (داباجليفلوزين)','لانتس (إنسولين)','ميكستارد (إنسولين)','نوفورابيد (إنسولين)'],
+htn:['كونكور (بيسوبرولول)','تينورمين (أتينولول)','كوزار (لوسارتان)','ديوفان / كو-ديوفان (فالسارتان)','ميكارديس (تيلميسارتان)','نورفاسك / أملور (أملوديبين)','إكسفورج','تريتاس (راميبريل)','كابوتن (كابتوبريل)','لازيكس (فوروسيميد)','ألدوميت (ميثيل دوبا)'],
+anti:['أسبرين 75 (كارديو أسبرين)','بلافيكس (كلوبيدوجريل)','بريليتا (تيكاجريلور)','ماريفان / وارفارين','زاريلتو (ريفاروكسابان)','إليكويس (أبيكسابان)','براداكسا (دابيجاتران)','كلكسان (إينوكسابارين)'],
+heart:['كونكور (بيسوبرولول)','أيزوكيت / أيسوردل (نترات)','كوردارون (أميودارون)','لانوكسين (ديجوكسين)','ليبيتور (أتورفاستاتين)','كرستور (روزوفاستاتين)'],
+asth:['فنتولين (سالبيوتامول)','سيمبيكورت','سيريتايد','سينجولير (مونتيلوكاست)'],epi:['ديباكين (فالبروات)','تجريتول (كاربامازيبين)','كيبرا (ليفيتيراسيتام)'],thy:['إلتروكسين (ليفوثيروكسين)','نيو-ميركازول (كاربيمازول)'],kid:[],liv:[],preg:[],alg:[],bf:[]};
+const DK=Object.keys(DIS);
+const ini=s=>{const c=(String(s).trim()[0]||'X'),M={ا:'A',أ:'A',إ:'A',آ:'A',ب:'B',ت:'T',ث:'S',ج:'G',ح:'H',خ:'K',د:'D',ذ:'Z',ر:'R',ز:'Z',س:'S',ش:'S',ص:'S',ض:'D',ط:'T',ظ:'Z',ع:'A',غ:'G',ف:'F',ق:'Q',ك:'K',ل:'L',م:'M',ن:'N',ه:'H',و:'W',ي:'Y',ة:'H',ى:'Y'};return M[c]||c.toUpperCase()};
+const ST={sOk:'#e8f0f3',sCar:'#8a5a2b',sDeep:'#c0392b',sRct:'#e0457b',sFill:'#ffffff',sCrown:'#d9b25f',sBr:'#8fa3ad',sPon:'#b9c2c8',sBad:'#4a3322',sRem:'#6b4a30',sExt:'#6b7b86',sImpl:'#9aa7b0',sImp:'#f2a1a1'};
+const TI={tFill:'F',tRct:'RCT',tExt:'X',tPro:'Cr',tImpl:'Im'};
+const ty=k=>{const n=k.slice(2);return 'ABCDE'.includes(n)?{A:'I',B:'I',C:'C',D:'M',E:'M'}[n]:{1:'I',2:'I',3:'C',4:'P',5:'P'}[n]||'M'};
+const arch=k=>k[0];
+function copts(k){const y=ty(k),u=arch(k)==='U',ad=/^[UL][RL]\d$/.test(k);
+if(y==='M')return !ad?[3]:/^L[RL]7$/.test(k)?[3,4,'C']:[3,4];
+if(y==='P')return u?[2]:[1,2];return u?[1]:[1,2]}
+function clab(k,n){const u=arch(k)==='U',y=ty(k);if(n==='C')return['C1','C2','C3'];n=+n;
+if(y==='M')return u?(n===4?['MB1','MB2','DB','P']:['MB','DB','P']):(n===4?['MB','ML','DB','DL']:['MB','ML','D']);
+if(n===1)return['Canal'];return y==='P'&&u?['B','P']:['B','L']}
+const CRW={I:'M16 66Q16 60 24 60H36Q44 60 44 66L42 104Q30 112 18 104Z',C:'M15 66Q15 60 23 60H37Q45 60 45 66L42 96L30 114L18 96Z',P:'M14 66Q14 60 22 60H38Q46 60 46 66L44 100Q40 108 36 104Q30 100 24 104Q20 108 16 100Z',M:'M6 68Q6 60 16 60H44Q54 60 54 68L52 102Q46 112 40 106Q34 100 30 106Q26 112 20 106Q14 112 8 102Z'};
+function rootsOf(y,u){return y==='I'?['M24 64Q25 30 30 6Q35 30 36 64Z']:y==='C'?['M23 64Q25 26 30 2Q35 26 37 64Z']:y==='P'?['M22 64Q24 34 27 8Q30 2 33 8Q36 34 38 64Z']:u?['M12 64Q12 32 15 10Q18 6 21 12Q25 36 27 64Z','M33 64Q35 36 39 12Q42 6 45 10Q48 32 48 64Z','M26 64Q28 44 30 28Q32 44 34 64Z']:['M8 64Q8 32 13 10Q17 6 20 12Q25 36 28 64Z','M32 64Q35 36 40 12Q43 6 47 10Q52 32 52 64Z']}
+function canalsOf(y,u){return y==='I'?['M30 66V12']:y==='C'?['M30 66V8']:y==='P'?(u?['M27 66Q26 34 28 14','M33 66Q34 34 32 14']:['M30 66Q30 34 30 14']):u?['M19 66Q17 38 17 18','M41 66Q43 38 43 18','M30 66Q30 48 30 34']:['M16 66Q14 38 15 18','M44 66Q46 38 45 18']}
+const MAT={pfm:['#f0e2c4','#6d7880'],zir:['#ffffff','#c9d3da'],emax:['#eef6ff','#9fbfdc'],metal:['#c9d0d5','#6d7880']};
+function tsvg(k,s){const y=ty(k),u=arch(k)==='U',st=s.st||'sOk',id='g'+k+Math.floor(Math.random()*1e5);
+const imp=st==='sImpl',ex=st==='sExt',pon=st==='sPon',bad=st==='sBad',rem=st==='sRem',cap=['sCrown','sBr','sPon'].includes(st)||(imp&&s.ct&&s.ct!=='none'),m=MAT[s.ct]||MAT.pfm;
+const dfs=`<defs><linearGradient id="${id}e" x1="0" x2="1"><stop offset="0" stop-color="#e9e1c9"/><stop offset=".5" stop-color="#fffdf5"/><stop offset="1" stop-color="#dcd2b4"/></linearGradient><linearGradient id="${id}r" x1="0" x2="1"><stop offset="0" stop-color="#cdbb8c"/><stop offset=".5" stop-color="#eadfbf"/><stop offset="1" stop-color="#c2ae7c"/></linearGradient><linearGradient id="${id}m" x1="0" x2="1"><stop offset="0" stop-color="#7c878f"/><stop offset=".5" stop-color="#e3e8ec"/><stop offset="1" stop-color="#6e7a82"/></linearGradient></defs>`;
+const R=rootsOf(y,u).map(d=>`<path d="${d}" fill="url(#${id}r)" stroke="#9a8756" stroke-width="1"/>`).join('');
+let b='';
+if(ex)b=`<g opacity=".4" fill="none" stroke="#9db1ba" stroke-width="1.5" stroke-dasharray="3 3">${rootsOf(y,u).map(d=>`<path d="${d}"/>`).join('')}<path d="${CRW[y]}"/></g>`;
+else{
+if(imp)b+=`<path d="M24 64L26 16Q30 10 34 16L36 64Z" fill="url(#${id}m)" stroke="#5c666d"/>${[0,1,2,3,4,5].map(i=>`<path d="M25 ${22+i*7}H35" stroke="#5c666d" stroke-width="1.6"/>`).join('')}<rect x="25" y="60" width="10" height="10" rx="2" fill="url(#${id}m)" stroke="#5c666d"/>`;
+else if(!pon)b+=R;
+if(st==='sRct')b+=canalsOf(y,u).map(d=>`<path d="${d}" fill="none" stroke="#e0457b" stroke-width="3.2" stroke-linecap="round"/>`).join('');
+if(bad)b+=`<path d="M10 66L16 78L22 70L28 84L34 70L42 82L50 66Z" fill="#4a3322" stroke="#2c1d12"/>`;
+else if(rem)b+=`<path d="M16 66L22 62L30 70L38 62L44 66Z" fill="#6b4a30" stroke="#2c1d12"/>`;
+else if(imp&&!cap)b+=`<rect x="22" y="68" width="16" height="12" rx="5" fill="#d9b25f" stroke="#8a6d1f"/>`;
+else if(cap){b+=`<path d="${CRW[y]}" fill="${m[0]}" stroke="${m[1]}" stroke-width="2.6"/><path d="M14 64H46" stroke="${m[1]}" stroke-width="3"/><ellipse cx="24" cy="84" rx="4" ry="10" fill="#fff" opacity=".6"/>`;if(st==='sBr'||pon)b+=`<rect x="-4" y="86" width="68" height="9" rx="3" fill="${m[0]}" stroke="${m[1]}" stroke-width="1.5"/>`}
+else{b+=`<path d="${CRW[y]}" fill="url(#${id}e)" stroke="#9a8756" stroke-width="1.2"/>`;
+if(st==='sCar')b+=`<path d="M20 80Q26 72 34 76Q42 82 36 92Q28 98 22 90Z" fill="#5a3a1c" opacity=".92"/>`;
+if(st==='sDeep')b+=`<path d="M17 76Q26 66 39 71Q48 82 39 97Q26 105 19 95Z" fill="#3a220f"/><circle cx="30" cy="85" r="4.5" fill="#e0204a"/><path d="M30 80V30" stroke="#e0204a" stroke-width="2.6" stroke-dasharray="3 2"/>`;
+if(st==='sFill')b+=s.fc==='b'?`<path d="M20 78Q30 68 40 78Q42 90 30 94Q18 90 20 78Z" fill="#3a3f45" stroke="#1c1f22"/><path d="M24 78Q30 73 35 77" stroke="#9aa3aa" stroke-width="1.6" fill="none"/>`:`<path d="M20 78Q30 68 40 78Q42 90 30 94Q18 90 20 78Z" fill="#fff" stroke="#b9b09a"/>`;
+if(st==='sRct')b+=`<ellipse cx="30" cy="80" rx="6" ry="5" fill="#fff" stroke="#b9b09a"/>`;
+if(st==='sImp')b+=`<rect x="-4" y="56" width="68" height="62" fill="#e58f8f" opacity=".6"/>`}
+}
+if(s.les&&s.les!=='les0'&&!ex){const w=y==='M'?24:y==='P'?15:11,c=s.les==='lesC'?['#1b2026','#e8d27a',1.6,14]:s.les==='lesG'?['#2a3138','#c9b27a',1.2,10]:['#3a1c20','#e0204a',1.4,9];b+=`<ellipse cx="30" cy="3" rx="${w}" ry="${c[3]}" fill="${c[0]}" opacity=".65" stroke="${c[1]}" stroke-width="${c[2]}" ${s.les==='lesA'?'stroke-dasharray="3 2"':''}/>`}
+return `<svg viewBox="0 0 60 120" style="overflow:visible">${dfs}<g ${u?'':'transform="translate(0,120) scale(1,-1)"'} ${st==='sImp'?'opacity=".7"':''}>${b}</g>${ex?`<text x="30" y="70" text-anchor="middle" font-size="38" fill="#e0707a" font-family="Arial">✕</text>`:''}</svg>`}
+const pl=k=>`<span class="pl q-${k.slice(0,2)}">${k.slice(2)}</span>`;
+const sar=n=>[...Array(n)].map((_,i)=>i+1);
+let cf=0,ready=false,dbg='',art=null,db=null,assets=null,owner=false,P=[],cur=null,tooth=null,qry='',cpath=[],view='new-patient',kid=false;
+function toast(m){const e=document.createElement('div');e.id='toast';e.textContent=m;document.body.append(e);setTimeout(()=>e.remove(),3500)}
+function chk(n,a,v){return '<div class="chk">'+a.map(([x,l])=>`<label><input type="checkbox" name="${n}" value="${esc(x)}" ${v&&v.includes(x)?'checked':''}>${esc(l)}</label>`).join('')+'</div>'}
+function applyL(){document.documentElement.lang=L;document.documentElement.dir=L==='ar'?'rtl':'ltr';document.querySelectorAll('nav [data-v]').forEach(b=>b.textContent=(b.dataset.v==='doctor'&&!owner?'🔒 ':'')+t(b.dataset.v));$('#lg').textContent=L==='ar'?'EN':'ع'}
+$('#lg').onclick=()=>{L=L==='ar'?'en':'ar';try{localStorage.setItem('dh_l',L)}catch(e){}applyL();show(view)};
+function show(v){view=v;try{location.hash=v}catch(e){}document.querySelectorAll('nav [data-v]').forEach(b=>b.classList.toggle('on',b.dataset.v===v));({home:rHome,'new-patient':rPatient,cases:rCases,share:rShare})[v]()}
+document.querySelectorAll('nav [data-v]').forEach(b=>b.onclick=()=>show(b.dataset.v));
+
+// ===== مريض جديد =====
+function rPatient(){
+const dl=DK.map(k=>[k,t(k)]);
+$('#app').innerHTML=`<form id="f"><div class="card"><h2>${t('pd')}</h2><div class="g">
+<label>${t('n')}<input name="n" required></label><label>${t('fa')}<input name="fa" required></label>
+<label>${t('bd')}<input type="date" name="bd" required></label><label>${t('nid')}<input name="nid" inputmode="numeric" maxlength="14" pattern="[0-9]{14}"></label>
+<label>${t('sx')}<select name="sx"><option value="m">${t('male')}</option><option value="f">${t('female')}</option></select></label>
+<label>${t('ph')}<input name="ph" type="tel" required></label><label>${t('ad')}<input name="ad"></label><label>${t('jb')}<input name="jb"></label></div></div>
+<div class="card"><h2>${t('mh')}</h2><label>${t('chr')}</label><div id="dis">${chk('ch',dl)}</div><div id="mp"></div>
+<label style="margin-top:10px">${t('oth')}<textarea name="md" rows="2"></textarea></label>
+<h3>${t('alg2')}</h3>${chk('al',['al1','al2','al3','al4','al5'].map(x=>[x,t(x)]))}<label style="margin-top:8px">${t('bt')}<select name="bt"><option value="">—</option>${['A+','A-','B+','B-','AB+','AB-','O+','O-'].map(x=>`<option>${x}</option>`).join('')}</select></label>
+<h3>${t('sg')}</h3>${chk('sg',['sg1','sg2','sg3','sg4','sg5'].map(x=>[x,t(x)]))}<label style="margin-top:8px">${t('sgd')}<textarea name="sgd" rows="2"></textarea></label>
+<h3>${t('labs')}</h3>${chk('lb',['l1','l2','l3','l4','l5'].map(x=>[x,t(x)]))}<p class="mu">${t('labn')}</p></div>
+<div class="card"><h2>${t('dh')}</h2>${chk('dh',[['fill',t('fill')],['ext',t('ext')],['pro',t('pro')],['rct',t('rct')],['orth',t('orth')],['scal',t('scal')]])}<label style="margin-top:10px">${t('det')}<textarea name="dn" rows="2"></textarea></label></div>
+<div class="card"><h2>${t('pref')}</h2>${chk('pd',['d0','d1','d2','d3','d4','d5','d6'].map(x=>[x,t(x)]))}${chk('pt',['ptm','pte'].map(x=>[x,t(x)]))}<label style="margin-top:10px">${t('src')}<select name="src"><option value="">—</option>${['sr1','sr2','sr3','sr4','sr5'].map(x=>`<option value="${x}">${t(x)}</option>`).join('')}</select></label></div>
+<div class="card"><h2>${t('hab')}</h2>${chk('hb',['smk','shs','brx','nail','mth','swt'].map(x=>[x,t(x)]))}<div class="g" style="margin-top:10px"><label>${t('lv')}<input name="lv" placeholder="${t('lvh')}"></label><label>${t('brs')}<select name="br"><option>0</option><option>1</option><option selected>2</option><option>3</option></select></label><label>${t('anx')}<select name="ax"><option value="0">${t('ax0')}</option><option value="1">${t('ax1')}</option><option value="2">${t('ax2')}</option></select></label><label>${t('ec')}<input name="ec"></label></div></div>
+<div class="card"><h2>${t('cc')}</h2><div class="g"><label>${t('why')}<select name="cc">${['pain','swell','clean','prost','impl'].map(x=>`<option value="${x}">${t(x)}</option>`).join('')}</select></label>
+<label>${t('cdesc')}<textarea name="cd" rows="2"></textarea></label><label>${t('loc')}<input name="loc"></label></div>
+<label style="margin-top:10px">${t('trig')}</label>${chk('tr',['cold','hot','sweet','chew','night','spont'].map(x=>[x,t(x)]))}
+<label style="margin-top:10px">${t('sev')}: <b id="pv">0</b>/10<input type="range" min="0" max="10" value="0" name="pn" oninput="pv.textContent=this.value"></label></div>
+<label style="margin:10px 0;color:var(--tx);display:flex;gap:8px;align-items:flex-start"><input type="checkbox" name="po" style="width:auto;margin-top:5px"> ${t('pubok2')}</label><label style="margin:10px 0;color:var(--tx);display:flex;gap:8px;align-items:flex-start"><input type="checkbox" name="cs" required style="width:auto;margin-top:5px"> ${t('cons')}</label><button class="pri" style="width:100%;padding:12px">${t('send')}</button></form><div id="res"></div>`;
+const all=()=>[...document.querySelectorAll('#dis input')];
+const sxs=()=>{const fm=$('[name=sx]').value==='f';['preg','bf'].forEach(k=>{const i=all().find(x=>x.value===k);i.parentElement.classList.toggle('hide',!fm);if(!fm&&i.checked){i.checked=false;i.dispatchEvent(new Event('change',{bubbles:true}))}})};
+const fm=$('#f');try{const dr=JSON.parse(localStorage.getItem('dh_draft')||'{}');for(const k in dr){const e=fm.elements[k];if(e&&!e.length&&e.type!=='checkbox'&&e.type!=='file')e.value=dr[k]}}catch(x){}
+fm.addEventListener('input',()=>{try{const d={};[...fm.elements].forEach(e=>{if(e.name&&!['checkbox','radio','submit','file'].includes(e.type)&&e.value)d[e.name]=e.value});localStorage.setItem('dh_draft',JSON.stringify(d))}catch(x){}});
+$('[name=sx]').onchange=sxs;sxs();
+$('#dis').onchange=e=>{const i=e.target,k=i.value;
+if(k==='nrm'&&i.checked)all().forEach(x=>{if(x!==i&&x.checked){x.checked=false;x.dispatchEvent(new Event('change',{bubbles:true}))}});
+else if(k!=='nrm'&&i.checked)all().find(x=>x.value==='nrm').checked=false;
+const o=$('#x_'+k);if(o)o.remove();
+if(!i.checked)return;let h='';
+if(k==='preg')h=`<label>${t('pregM')}<select name="pm">${sar(9).map(x=>`<option>${x}</option>`).join('')}</select></label>`;
+else if(k==='bf')h=`<div class="g"><label>${t('bfY')}<input name="by" type="number" min="0" max="10"></label><label>${t('bfM')}<input name="bm" type="number" min="0" max="11"></label></div>`;
+else if(DIS[k].length)h=chk('med_'+k,DIS[k].map(x=>[x,x]));
+if(h){const d=document.createElement('div');d.id='x_'+k;d.innerHTML=`<h3>${t(k)}</h3>`+h;$('#mp').append(d)}};
+$('#f').onsubmit=e=>{e.preventDefault();try{localStorage.removeItem('dh_draft')}catch(x){}const f=new FormData(e.target),g=k=>f.get(k)||'',a=k=>f.getAll(k);
+let ch=a('ch');if(!ch.length)ch=['nrm'];const med={};ch.forEach(k=>{if(DIS[k].length)med[k]=a('med_'+k)});
+const [y,mo,d]=g('bd').split('-');
+const p={id:'p'+Date.now(),pre:ini(g('n'))+ini(g('fa')).toLowerCase()+'_'+d+mo+y.slice(2),created:new Date().toISOString(),n:g('n'),fa:g('fa'),bd:g('bd'),nid:g('nid'),sx:g('sx'),ph:g('ph'),ad:g('ad'),jb:g('jb'),ch,med,pm:g('pm'),by:g('by'),bm:g('bm'),md:g('md'),sg:a('sg'),sgd:g('sgd'),lb:a('lb'),dh:a('dh'),dn:g('dn'),cc:g('cc'),cd:g('cd'),loc:g('loc'),tr:a('tr'),pn:g('pn'),pf:{d:a('pd'),t:a('pt')},src:g('src'),al:a('al'),bt:g('bt'),po:g('po')?1:0,hb:a('hb'),lv:g('lv'),br:g('br'),ax:g('ax'),ec:g('ec'),teeth:{},ans:{},labs:[]};
+const txt=`🦷 مريض جديد - Dent Hakiem\nالكود: ${p.pre}\nالاسم: ${p.n} ${p.fa}\nميلاد: ${p.bd} | موبايل: ${p.ph}\nالشكوى: ${T[p.cc][0]} - ${p.cd} (${p.pn}/10)\nأمراض: ${ch.map(k=>T[k][0]).join('، ')}${(p.pf.d.length||p.pf.t.length)?'\nالموعد المناسب: '+[...p.pf.d,...p.pf.t].map(x=>T[x][0]).join('، '):''}${p.al.length?'\nحساسية: '+p.al.map(x=>T[x][0]).join('، '):''}\nأريد تحديد موعد.\n\nDATA:`+btoa(unescape(encodeURIComponent(JSON.stringify(p))));
+const url='https://wa.me/'+DOC_PHONE+'?text='+encodeURIComponent(txt);
+$('#res').innerHTML=`<div class="card"><h2>${t('ready')}</h2><p class="mu">${t('wa')}</p><a class="btn pri" href="${url}" target="_blank" rel="noopener" style="display:block;text-align:center;text-decoration:none">${t('openwa')}</a></div>`;
+$('#res').scrollIntoView();window.open(url,'_blank')}}
+
+// ===== الأرشيف =====
+const CATS=[{k:'rest',n:['حشو','Restoration'],ch:[{k:'rct',n:['حشو عصب','RCT'],ch:[{k:'ant',n:['حشو عصب الأسنان الأمامية','RCT of anterior']},{k:'post',n:['حشو عصب الضروس الخلفية','RCT of posterior']}]},{k:'op',n:['حشو عادي','Operative']},{k:'est',n:['حشو تجميلي','Esthetics']}]},
+{k:'pro',n:['تركيبات','Prosthesis'],ch:[{k:'zir',n:['تركيبات زيركونيا وإيماكس','Zirconia / E.max']},{k:'pfm',n:['تركيبات بورسلين','Porcelain · PFM']}]},
+{k:'scal',n:['جير وصبغات','Scaling / stains']},{k:'impl',n:['زراعة','Implant']},{k:'ortho',n:['تقويم','Ortho']}];
+let cmax=12;const cn2=n=>n.n[L==='ar'?0:1];
+function cnode(path){let n={ch:CATS},pr=[];for(const k of path){n=n.ch.find(x=>x.k===k);pr.push(n)}return[n,pr]}
+function leaves(a,p,l){return a.flatMap(n=>n.ch?leaves(n.ch,[...p,n.k],[...l,cn2(n)]):[[[...p,n.k].join('/'),[...l,cn2(n)].join(' › ')]])}
+const cnt=pth=>D.cases.filter(c=>(c.cat||'').startsWith(pth)).length;
+function rCases(){
+const [node,pr]=cnode(cpath),pp=cpath.join('/'),kids=node.ch||[],lv=leaves(CATS,[],[]);
+const here=D.cases.map((c,i)=>[c,i]).filter(([c])=>!pp||(c.cat||'').startsWith(pp));
+$('#app').innerHTML=(owner&&art?`<div class="card"><h2>${t('addc')}</h2><div class="g"><label>${t('ccat')}<select id="cs">${lv.map(([v,l])=>`<option value="${v}" ${v.startsWith(pp)&&pp?'selected':''}>${esc(l)}</option>`).join('')}</select></label><label>${t('ctitle')}<input id="ct"></label><label>${t('cdsc')}<input id="cd"></label><label>${t('files')}<input id="cf" type="file" accept="image/*,video/*" multiple></label></div><button class="pri" id="ca" style="margin-top:8px">${t('publish')}</button></div>`:'')+
+`<div class="card bc"><button data-c="">📁 ${t('cases')}</button>${pr.map((n,i)=>` › <button data-c="${cpath.slice(0,i+1).join('/')}">${esc(cn2(n))}</button>`).join('')}</div>`+
+(kids.length?`<div class="cases">${kids.map(n=>{const q=[...cpath,n.k].join('/');return `<button class="card fold" data-c="${q}"><div class="fi">${ICO[n.k]||'📁'}</div><b>${esc(cn2(n))}</b><div class="mu">${cnt(q)}</div></button>`}).join('')}</div>`:'')+
+`<div class="cases">${here.slice(0,cmax).map(([c,i])=>`<div class="card"><h2>${esc(c.t)}</h2><div class="mu">${esc(c.d)}</div>${c.m.map(m=>m.k==='i'?`<a href="${esc(m.u)}" data-lb="${esc(m.u)}"><img loading="lazy" src="${esc(m.u)}" alt=""></a>`:`<video src="${esc(m.u)}" controls preload="metadata"></video>`).join('')}${owner&&art?`<button data-del="${i}" style="margin-top:8px">${t('del')}</button>`:''}</div>`).join('')||(kids.length?'':`<p class="mu">${t('nocase')}</p>`)}</div>${here.length>cmax?`<button class="pri" id="more" style="width:100%;margin-top:10px">${t('more')} (${here.length-cmax})</button>`:''}`;
+document.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{cpath=b.dataset.c?b.dataset.c.split('/'):[];cmax=12;rCases()});
+document.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{D.cases.splice(b.dataset.del,1);publish()});
+document.querySelectorAll('[data-lb]').forEach(a=>a.onclick=e=>{e.preventDefault();lb(a.dataset.lb)});
+const mo=$('#more');if(mo)mo.onclick=()=>{cmax+=12;rCases()};const ca=$('#ca');if(ca)ca.onclick=async()=>{const fs=[...$('#cf').files];if(!fs.length)return toast(t('need'));ca.disabled=true;const m=[];
+try{for(const f of fs){if(f.type.startsWith('video')){m.push({k:'v',u:(await assets.upload(f)).url})}else m.push({k:'i',u:(await assets.upload(await shrink(f))).url})}
+D.cases.push({t:$('#ct').value||('Case '+(cnt($('#cs').value)+1)),d:$('#cd').value,cat:$('#cs').value,m});publish()}catch(e){toast(t('upf'));ca.disabled=false}}}
+function shrink(f){return new Promise((ok,no)=>{const i=new Image();i.onload=()=>{const s=Math.min(1,1600/Math.max(i.width,i.height)),c=document.createElement('canvas');c.width=i.width*s;c.height=i.height*s;c.getContext('2d').drawImage(i,0,0,c.width,c.height);c.toBlob(b=>ok(b),'image/jpeg',.85)};i.onerror=no;i.src=URL.createObjectURL(f)})}
+function publish(){const c=document.documentElement.cloneNode(true);c.querySelector('#app').innerHTML='';c.querySelector('#data').textContent=JSON.stringify(D).replace(/</g,'\\u003c');
+art.publish('<!doctype html>'+c.outerHTML).catch(()=>toast(t('fail')))}
+
+function lb(u){const o=document.createElement('div');o.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:50;display:grid;place-items:center;padding:10px';o.innerHTML=`<img src="${u}" style="max-width:100%;max-height:92vh;border-radius:10px"><button style="position:fixed;top:14px;inset-inline-end:14px">✕</button>`;o.onclick=()=>o.remove();document.body.append(o)}
+const TIPS=[['🪥','فرّش أسنانك مرتين يوميًا بمعجون فلورايد لمدة دقيقتين','Brush twice a day with fluoride toothpaste for two minutes'],['🧵','استخدم خيط الأسنان مرة يوميًا على الأقل','Floss at least once a day'],['🍬','قلّل السكريات والمشروبات الغازية بين الوجبات','Limit sugary snacks and soft drinks between meals'],['🩺','كشف دوري كل 6 شهور يوفّر عليك علاجات كتير','A check-up every 6 months saves you bigger treatments'],['🚭','التدخين يضعف اللثة ويبطّئ الالتئام','Smoking weakens gums and slows healing'],['🧊','ألم أو ورم؟ متستناش، تواصل معنا بسرعة','Pain or swelling? Do not wait, contact us quickly']];
+let ip=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();ip=e;const b=$('#inst');if(b)b.classList.remove('hide')});
+function rHome(){
+const qq=(()=>{try{const q=qrcode(0,'M');q.addData(SITE);q.make();return q.createSvgTag(5)}catch(e){return ''}})();
+const ch=L==='ar'?'‹':'›';
+const go=(v,ic,h,sub)=>`<button class="lk" data-go="${v}"><span class="ic">${ic}</span><b>${h}<small>${sub}</small></b><span class="ch">${ch}</span></button>`;
+const ln=(href,ic,h,sub)=>`<a class="lk" href="${href}" target="_blank" rel="noopener" style="text-decoration:none"><span class="ic">${ic}</span><b>${h}<small dir="auto">${sub}</small></b><span class="ch">${ch}</span></a>`;
+const ql=L==='ar'?0:1;
+$('#app').innerHTML=`<div class="hero"><h1>Dent Hakiem <span style="-webkit-text-fill-color:#3de0c4">•</span></h1><div class="dn">${t('dn')}</div><span class="pill">${t('tag')}</span><i></i></div>
+${go('new-patient','🧑‍⚕️',t('new-patient'),t('hs1'))}${go('cases','🗂️',t('cases'),t('hs2'))}
+${ln('https://wa.me/'+DOC_PHONE+'?text='+encodeURIComponent('مرحبًا دكتور، أريد الاستفسار'),'💬',t('contact'),'+'+DOC_PHONE)}
+${ln('tel:+'+DOC_PHONE,'📞',t('callu'),'+'+DOC_PHONE)}
+${CLINIC.address[ql]?ln(CLINIC.map||'#','📍',t('addr'),esc(CLINIC.address[ql])):''}${CLINIC.hours[ql]?`<div class="lk"><span class="ic">🕒</span><b>${t('hrs')}<small>${esc(CLINIC.hours[ql])}</small></b></div>`:''}
+<button class="lk hide" id="inst"><span class="ic">📲</span><b>${t('inst')}</b></button>
+<div class="card"><h2>💡 ${t('tips')}</h2>${TIPS.map(x=>`<div class="al2"><span style="font-size:22px">${x[0]}</span><span style="flex:1;margin:0 10px">${x[1+ql]}</span></div>`).join('')}</div>
+<div class="qrc"><div class="q" id="qr">${qq}</div><p>${t('qrp')}</p></div>`;
+const sv=$('#qr svg');if(sv){sv.style.width='100%';sv.style.height='auto'}
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>show(b.dataset.go));
+const ib=$('#inst');if(ib){if(ip)ib.classList.remove('hide');ib.onclick=async()=>{if(!ip)return;ip.prompt();await ip.userChoice;ip=null;ib.classList.add('hide')}}}
+function rShare(){const mk=u=>{const q=qrcode(0,'M');q.addData(u);q.make();return q.createSvgTag(5)};
+const one=(l,u)=>`<div class="qrc" style="margin-bottom:12px"><h2>${l}</h2><div class="q qq">${mk(u)}</div><p dir="ltr" style="word-break:break-all;font-size:12px">${u}</p></div>`;
+$('#app').innerHTML=one('Dent Hakiem',SITE)+one(t('new-patient'),SITE+'#new-patient')+one(t('cases'),SITE+'#cases');
+document.querySelectorAll('.qq svg').forEach(v=>{v.style.width='100%';v.style.height='auto'})}
+// ===== تشغيل =====
+const H=location.hash.slice(1);applyL();
+const AL=['home','new-patient','cases','share'];
+document.querySelectorAll('header img,header h1').forEach(e=>e.onclick=()=>show('home'));
+fetch('cases.json?v='+Date.now()).then(r=>r.ok?r.json():[]).then(a=>{D.cases=Array.isArray(a)?a:[]}).catch(()=>{}).finally(()=>{ready=true;show(AL.includes(H)?H:'home')});
+window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(AL.includes(h)&&h!==view)show(h)});
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script>
+</body>
+</html>
