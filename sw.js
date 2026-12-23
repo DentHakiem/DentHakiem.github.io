@@ -1,10 +1,10 @@
 /* Dent Hakiem — offline shell
    الشبكة الأول للصفحة (عشان ?v=N يجيب النسخة الجديدة)،
    والملفات الثابتة من الكاش. اسم الكاش بيتغير مع كل بناء. */
-var BUILD='v76';
+var BUILD='v77';
 var CACHE = 'dh-' + BUILD;
 var SHELL = new URL('./index.html', self.location).href;
-var ASSETS = ['./manifest.json', './icon-192.png', './icon-512.png', './icon-180.png', './icon-maskable-512.png']
+var ASSETS = ['./manifest.json', './icon-192.png', './icon-512.png']
   .map(function (u) { return new URL(u, self.location).href; });
 
 self.addEventListener('install', function (e) {
