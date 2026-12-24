@@ -4,7 +4,7 @@
   "description": "ملف المريض، خريطة الأسنان، خطة العلاج، وبوابة المريض — عيادة دنت حكيم.",
   "lang": "ar",
   "dir": "rtl",
-  "start_url": "./?v=81&src=pwa",
+  "start_url": "./?v=82&src=pwa",
   "scope": "./",
   "display": "standalone",
   "display_override": [
